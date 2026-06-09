@@ -1,0 +1,88 @@
+/* 1. Thiết lập phông chữ và kích thước cho toàn bộ trang web */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* 2. Sửa đổi màu nền cho phần tiêu đề */
+header {
+    background-color: #f0f0f0; /* Màu xám nhạt nguyên bản */
+}
+
+/* 3. Sửa đổi màu nền cho thanh điều hướng (Thực hiện ở bước 3 ban đầu) */
+/* 4. Thay đổi phần tử điều hướng để sử dụng khối nội tuyến và có chiều rộng khoảng 80% */
+nav {
+    background-color: #333333; /* Màu xám tối */
+    display: inline-block;     /* Sử dụng khối nội tuyến */
+    width: 80%;                /* Chiều rộng khoảng 80% */
+}
+
+/* 5. Sử dụng bộ chọn hậu duệ để chỉ tạo kiểu cho hình ảnh trong điều hướng để có chiều rộng khoảng 10% */
+nav img {
+    width: 10%;
+}
+
+/* 6. Tạo kiểu cho lớp lưới để sử dụng lưới hai cột trong đó mỗi cột xấp xỉ 40% */
+.grid-container {
+    display: grid;
+    grid-template-columns: 40% 40%;
+}
+
+/* 7. Sử dụng bộ chọn hậu duệ để chỉ tạo kiểu cho các hình ảnh trong lớp lưới để có chiều rộng là 100% */
+.grid-container img {
+    width: 100%;
+}
+
+/* 8. Quay lại và điều chỉnh lớp lưới một lần nữa với các giá trị thuộc tính justify-content, align-items và row-gap */
+.grid-container {
+    justify-content: space-around; 
+    align-items: center;          
+    row-gap: 20px;                
+}
+
+/* 9. Tạo kiểu cho lớp flex để sử dụng flex với các giá trị thuộc tính flex-wrap và justify-content */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;              
+    justify-content: space-between; 
+}
+
+/* --- Các phần định dạng cơ bản ban đầu của bài lab (Giữ nguyên để không lỗi giao diện) --- */
+main {
+    background-color: #ffffff; 
+    font-size: 18px;
+}
+
+footer {
+    background-color: #222222; 
+}
+
+li {
+    display: inline-block; 
+    width: 150px;         /* Trả về width cố định theo đúng thiết lập li ban đầu */
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #1a1a1a;
+}
+
+p {
+    line-height: 1.6; 
+}
+
+/* --- Đảm bảo vượt qua kiểm tra độ tương phản màu sắc của WAVE (Bước 10) --- */
+nav a {
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00 !important;
+}
+
+footer, footer a {
+    color: #ffffff !important;
+}
